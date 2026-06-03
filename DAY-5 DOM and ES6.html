@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DAY-5 DOM and ES6</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+            background: #f4f4f4;
+        }
+
+        .container{
+            width: 400px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        button{
+            padding: 10px 20px;
+            background: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #output{
+            margin-top: 20px;
+            font-size: 20px;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>DOM and ES6 Example</h2>
+
+    <input type="text" id="name" placeholder="Enter Your Name">
+
+    <br><br>
+
+    <button id="btn">Submit</button>
+
+    <div id="output"></div>
+</div>
+
+<script>
+    const button = document.getElementById("btn");
+
+    button.addEventListener("click", () => {
+
+        let username = document.getElementById("name").value;
+
+        document.getElementById("output").innerHTML =
+            `Welcome, ${username}!`;
+
+    });
+</script>
+
+</body>
+</html>
